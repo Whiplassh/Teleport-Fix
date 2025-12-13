@@ -1,0 +1,13 @@
+{
+  "screen.teleporteffects.color_select": "Select Teleport Effect Color",
+  "color.red": "Red",
+  "color.orange": "Orange",
+  "color.yellow": "Yellow",
+  "color.green": "Green",
+  "color.blue": "Blue",
+  "color.indigo": "Indigo",
+  "color.violet": "Violet",
+  "color.white": "White",
+  "color.black": "Black",
+  "tooltip.teleporteffects.open_menu": "Press K to open color selection"
+}

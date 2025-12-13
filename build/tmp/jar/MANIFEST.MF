@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Specification-Title: TeleportFX
+Specification-Vendor: Example
+Specification-Version: 4
+Implementation-Title: teleportfx
+Implementation-Version: 4.0
+Implementation-Vendor: Example
+
