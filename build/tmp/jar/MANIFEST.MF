@@ -1,8 +1,8 @@
 Manifest-Version: 1.0
-Specification-Title: TeleportFX
-Specification-Vendor: Example
-Specification-Version: 4
-Implementation-Title: teleportfx
-Implementation-Version: 4.0
-Implementation-Vendor: Example
+Specification-Title: teleportfix
+Specification-Vendor: Whipplash
+Specification-Version: 1
+Implementation-Title: Teleport Fix
+Implementation-Version: 1.0.0
+Implementation-Vendor: Whipplash
 
