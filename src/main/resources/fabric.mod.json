@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "teleportfx",
+  "version": "${version}",
+  "name": "Teleport FIX",
+  "description": "Teleport effects and nearby entity transport. Press U to choose one of nine themes.",
+  "authors": [
+    "Frolov Maxim"
+  ],
+  "license": "MIT",
+  "icon": "assets/teleport-fix/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.whipplash.teleportfix.TeleportFix"
+    ],
+    "client": [
+      "net.whipplash.teleportfix.client.TeleportFixClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "teleport-fix.mixins.json"
+  ]
+}

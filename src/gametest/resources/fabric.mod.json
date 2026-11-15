@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "teleportfx_tests",
+  "version": "1.0.0",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "net.whipplash.teleportfix.test.PortTests"
+    ],
+    "fabric-client-gametest": [
+      "net.whipplash.teleportfix.test.PortClientTest"
+    ]
+  }
+}

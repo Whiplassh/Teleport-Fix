@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "net.whipplash.teleportfix.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["LegacyThemeMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
